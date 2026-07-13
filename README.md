@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Mahdi Hassani 👋
 
-<!--
-**mahdihassani1408-rgb/mahdihassani1408-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ront-End Developer | HTML, CSS, JavaScript
+Building responsive, accessible, and fast websites.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Projects
+- 🍽 [Restaurant Website](https://github.com/mahdihassani1409-rgb/Restaurant-Website) - Fully responsive landing page
+
+
+## 📫 Contact
+- [LinkedIn]()
+- Email: mahdihassani1408@gmail.com
