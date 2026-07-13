@@ -6,7 +6,7 @@ Building responsive, accessible, and fast websites.
 Here are some ideas to get you started:
 
 ## 🛠 Projects
-- 🍽 [Restaurant Website](https://github.com/mahdihassani1409-rgb/Restaurant-Website) - Fully responsive landing page
+- 🍽 [Restaurant Website](https://github.com/mahdihassani1408-rgb/Restaurant-Website) - Fully responsive landing page
 
 
 ## 📫 Contact
